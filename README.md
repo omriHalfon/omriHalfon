@@ -1,7 +1,9 @@
 <h1 align="center">Omri Halfon</h1>
+
 <p align="center"><strong>Software Engineering Student · Embedded Software & Full-Stack Development</strong></p>
 <p align="center">Bar-Ilan University | BIU Racing — Vehicle Control Unit</p>
 <p align="center"><a href="https://portfolio.omrihalfon48.chatgpt.site">Engineering Portfolio & Project Demos</a> · <a href="https://www.linkedin.com/in/omri-halfon-140305356/">LinkedIn</a></p>
+<p align="center"><strong><a href="https://github.com/omriHalfon/omriHalfon/blob/main/PROJECTS.md">Technical Project Case Studies — Architecture, Demos & Source Code</a></strong></p>
 
 ---
 
@@ -18,10 +20,10 @@ I'm a third-year B.Sc. Software Engineering student who enjoys building systems 
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
-| **GripSensePro** 🏆 | Simulated grip-limit detection, active aerodynamic control and live telemetry. [Watch demos](https://portfolio.omrihalfon48.chatgpt.site) | Embedded C, STM32, UART, Python |
-| **[DriveStack](https://github.com/yoavbenNun/DriveStack)** | Collaborative cloud-drive project with a C++ backend and React interface. | C++, React |
-| **Evenia / HatunApp** | Event management platform with RSVP, seating optimization and guest management. [Website repository](https://github.com/omriHalfon/HatunApp-Website) | Node.js, JavaScript, Supabase, PostgreSQL |
-| **[Item12](https://github.com/omriHalfon/item-12)** | Python tool for batch extraction of territory information from franchise disclosure PDFs, designed to process up to 2,000 files. | Python, PDF processing |
+| **[GripSensePro](https://github.com/omriHalfon/omriHalfon/blob/main/PROJECTS.md#gripsensepro)** 🏆 | Simulated grip-limit detection, active aerodynamic control and live telemetry. [Watch demos](https://portfolio.omrihalfon48.chatgpt.site) | Embedded C, STM32, UART, Python |
+| **[DriveStack](https://github.com/yoavbenNun/DriveStack)** | Collaborative cloud-drive project with a C++ storage service, Node.js API and React interface. [Architecture](https://github.com/omriHalfon/omriHalfon/blob/main/PROJECTS.md#drivestack) | C++, Node.js, React, MongoDB |
+| **[Evenia / HatunApp](https://github.com/omriHalfon/omriHalfon/blob/main/PROJECTS.md#evenia--hatunapp)** | Event management platform in development: RSVP, seating and guest management. [Website repository](https://github.com/omriHalfon/HatunApp-Website) | Node.js, JavaScript, Supabase, PostgreSQL |
+| **[Item12](https://github.com/omriHalfon/item-12)** | Python/Flask extractor for the territory section of franchise disclosure PDFs. Public version handles one PDF per request. [Technical notes](https://github.com/omriHalfon/omriHalfon/blob/main/PROJECTS.md#item12) | Python, Flask, PDF processing |
 
 ### Technical toolkit
 
